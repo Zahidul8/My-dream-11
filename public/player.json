@@ -1,0 +1,122 @@
+[
+  {
+    "playerImage": "https://i.ibb.co.com/cc7n2ybf/Shakib-Al-Hasan-1-1.jpg",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 9.2,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 120000
+  },
+  {
+      "playerImage": "https://i.ibb.co.com/VcLY5H34/ehs1f6kg-tamim-iqbal-625x300-26-October-19.webp",
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Batsman",
+    "rating": 8.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "N/A",
+    "price": 95000
+  },
+  {
+  "playerImage": "https://i.ibb.co.com/TD5TBQ2k/383539.webp",
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 110000
+  },
+  {
+   "playerImage": "https://i.ibb.co.com/twWfWZST/mahmudullah-bangladesh-JF82-XP.jpg",
+    "playerName": "Mahmudullah Riyad",
+    "playerCountry": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 8.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Offbreak",
+    "price": 87000
+  },
+  {
+   "playerImage": "https://i.ibb.co.com/3Yfnn1gs/gettyimages-2154220616-612x612.jpg",
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playingRole": "All-rounder",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 150000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/yFPmg7kV/Whats-App-Image-2024-01-25-at-07-52-26.webp",
+    "playerName": "Chris Gayle",
+    "playerCountry": "West Indies",
+    "playingRole": "Batsman",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 140000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/HfF6PgJ4/Kieron-Pollard-retires-from-international-cricket.webp",
+    "playerName": "Kieron Pollard",
+    "playerCountry": "West Indies",
+    "playingRole": "All-rounder",
+    "rating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 135000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/B0YM7gR/8e3098497db254c317fc5d33d36f3500.jpg",
+    "playerName": "AB de Villiers",
+    "playerCountry": "South Africa",
+    "playingRole": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "price": 145000
+  },
+  {
+   "playerImage": "https://i.ibb.co.com/cKyPwVvH/lasith-malinga-who-didnt-attract-any-takers-in-ipl-2018-auction-will-be-mumbai-indians-bowling-mento.webp",
+    "playerName": "Lasith Malinga",
+    "playerCountry": "Sri Lanka",
+    "playingRole": "Bowler",
+    "rating": 8.7,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 100000
+  },
+  {
+   "playerImage": "https://i.ibb.co.com/RTrbnNVp/Sunil-Narine.jpg",
+    "playerName": "Sunil Narine",
+    "playerCountry": "West Indies",
+    "playingRole": "All-rounder",
+    "rating": 8.8,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 105000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/B58L2mTx/warner-player-of-the-tournamen-0-1200x768-1-1.webp",
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playingRole": "Batsman",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 138000
+  },
+  {
+   "playerImage": "https://i.ibb.co.com/x8dXCbv8/images.jpg",
+    "playerName": "Sam Curran",
+    "playerCountry": "England",
+    "playingRole": "All-rounder",
+    "rating": 8.6,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm medium-fast",
+    "price": 115000
+  }
+]

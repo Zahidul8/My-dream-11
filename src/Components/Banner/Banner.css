@@ -1,0 +1,8 @@
+
+.banner-bg {
+    background:url('../../assets/bg-shadow.png'), linear-gradient(rgba(5, 18, 29, 0.973));
+}
+
+.banner-heading {
+    font-size: clamp(24px, 7vw, 40px);
+}

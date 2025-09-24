@@ -1,0 +1,3 @@
+.player-font-size {
+    font-size: clamp(16px, 5vw, 24px);
+}

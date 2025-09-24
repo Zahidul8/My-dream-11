@@ -1,0 +1,5 @@
+.bg-image {
+     background: url('../../assets//bg-shadow.png'), linear-gradient(rgba(245, 242, 242, 0.842));
+    background-repeat: no-repeat;
+    background-size: cover;
+}
